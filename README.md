@@ -1,7 +1,7 @@
 ### Hi, I'm Đỗ Huy Du 👋
 
-**Computer Science Student @ HUST SoICT**  
-Backend Development • LLM/NLP
+**Information Technology Student at HUST SoICT**  
+LLM/NLP • Backend Development
 
-- 🔭 Currently exploring LLM inference optimization, distributed backends.
-- 🛠️ Working with Python, Pytorch, and Docker.
+- 🔭 Currently exploring LLM inference optimization.
+- 🛠️ Working with Python, Pytorch, CUDA.
